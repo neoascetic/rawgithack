@@ -16,5 +16,6 @@ rawgit.hack supports the following source code hosting platforms:
 - **[Bitbucket](https://bitbucket.org)** - served via `bb.githack.com` subdomain
 - **[Gitea](https://gitea.com)** - served via `gt.githack.com` subdomain
 - **[Codeberg](https://codeberg.org)** - served via `cb.githack.com` subdomain
+- **[Codefloe](https://codefloe.com)** - served via `cf.githack.com` subdomain
 
 Both development and production (CDN) URLs are available for each platform.
