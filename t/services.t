@@ -67,3 +67,11 @@ Host: cb.githack.com
 === cbcdn.githack.com serves files
 --- more_headers
 Host: cbcdn.githack.com
+
+=== cf.githack.com serves files
+--- more_headers
+Host: cf.githack.com
+
+=== cfcdn.githack.com serves files
+--- more_headers
+Host: cfcdn.githack.com
