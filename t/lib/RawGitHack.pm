@@ -12,6 +12,9 @@ package RawGitHack;
 #   use RawGitHack;
 #   RawGitHack::setup();
 #   run_tests();
+#
+# Pass `upstream_port => N` to setup() to point all upstreams at another port
+# (e.g. at an embedded `--- tcp_listen` mock) instead of the test server.
 
 use strict;
 use warnings;
@@ -39,9 +42,11 @@ sub load_conf {
 }
 
 sub setup {
+  my %opt = @_;
+
   Test::Nginx::Util::use_hup();
 
-  my $conf = load_conf($Test::Nginx::Util::ServerPort);
+  my $conf = load_conf($opt{upstream_port} // $Test::Nginx::Util::ServerPort);
 
   Test::Nginx::Util::add_block_preprocessor(sub {
     my $block = shift;
